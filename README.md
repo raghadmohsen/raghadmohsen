@@ -1,24 +1,37 @@
-# Hi, I’m Raghad Mohsen
+# Raghad Mohsen
+**Software Developer · Applied AI**
 
-**Software Development · Applied AI**  
-**Programming languages** · Swift, C#, Python, Java
+I build iOS and watchOS apps, work with .NET APIs, and explore how AI can make software more useful.
 
-I build apps for Apple platforms and web APIs with .NET. I’m an Apple Developer Academy alumna and lead the Swifters Community, where I help bring developers together to learn and share what they build.
+[LinkedIn](https://www.linkedin.com/in/raghad-mohsen-27a51423a/)
 
-[Find me on LinkedIn](https://www.linkedin.com/in/raghad-mohsen-27a51423a/)
+---
 
-## Featured projects
+## Tech Stack
 
-| Project | What it does | 
+![Swift](https://img.shields.io/badge/Swift-24292F?style=flat-square&logo=swift&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-24292F?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292F?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-24292F?style=flat-square&logo=dotnet&logoColor=white)
+
+| Area | Technologies |
 | --- | --- |
-| [Task Management API](https://github.com/raghadmohsen/TaskManagementApi) | A task manager with a browser interface and a REST API built with ASP.NET Core, EF Core, and SQL Server. |
-| [Apple Watch ML Demo](https://github.com/raghadmohsen/seizure-detection-watch-demo) | An educational prototype exploring wearable sensor data and on-device machine learning with HealthKit and Core ML. [Read the write-up](https://lnkd.in/eVupQcjz). |
-| [Hydrate](https://github.com/raghadmohsen/Hydrate) | An iOS app for setting daily water intake goals, tracking progress, and getting reminders. |
+| Mobile & architecture | iOS, Android, watchOS, SwiftUI, Kotlin Multiplatform, SwiftData, MVVM |
+| Apple frameworks | App Intents (Siri), HealthKit, UserNotifications, MultipeerConnectivity |
+| AR & applied AI | ARKit, RealityKit, Core ML, Apple Intelligence |
+| Scanning | NFC, QR codes, OCR |
+| Backend & data | ASP.NET Core, EF Core, SQL Server |
+| Developer tools | Git, GitHub, Xcode, Android Studio, VS Code |
+| Design & UX | Figma, UX research, wireframing, accessibility |
 
-## Applied AI
+---
 
-I’m exploring agent harness design through a Kaggle challenge focused on how AI agents reason through physical engineering problems and check their solutions.
+## Contribution Activity
 
-## Background
+![3D contribution calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
-Apple Developer Academy at TUWAIQ alumna · Networking & Security student at Arab Open University · CompTIA Network+ · eJPT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/snake-dark.svg">
+  <img alt="Animated GitHub contribution snake" src="./assets/contributions/snake.svg">
+</picture>
