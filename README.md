@@ -9,7 +9,7 @@ I build apps for Apple platforms and web APIs with .NET. I’m an Apple Develope
 
 ## Featured projects
 
-| Project | What it does |
+| Project | What it does | 
 | --- | --- |
 | [Task Management API](https://github.com/raghadmohsen/TaskManagementApi) | A task manager with a browser interface and a REST API built with ASP.NET Core, EF Core, and SQL Server. |
 | [Apple Watch ML Demo](https://github.com/raghadmohsen/seizure-detection-watch-demo) | An educational prototype exploring wearable sensor data and on-device machine learning with HealthKit and Core ML. [Read the write-up](https://lnkd.in/eVupQcjz). |
